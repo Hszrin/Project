@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>사칙연산 계산기</title>
+</head>
+<body>
+    <h1>사칙연산 계산기</h1>
+
+    <form method="POST">
+        <input type="number" step="any"
+               name="a" placeholder="첫 번째 숫자" required>
+
+        <select name="op">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+
+        <input type="number" step="any"
+               name="b" placeholder="두 번째 숫자" required>
+
+        <button type="submit">계산하기</button>
+    </form>
+
+    <h2>결과: {{ result }}</h2>
+</body>
+</html>
